@@ -116,7 +116,7 @@
             "app-dir": ".build"
         },
         "branch-alias": {
-            "dev-develop": "10.3.x-dev"
+            "dev-master": "11.0.x-dev"
         }
     }
 }
