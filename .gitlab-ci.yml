@@ -37,7 +37,7 @@ php-lint74:
     - composer require overtrue/phplint
     - .build/bin/phplint -c .gitlab/.phplint.yml
 php-cs-fixer:
-  image: composer:1.6
+  image: composer:2
   stage: CGL
   before_script:
     - composer remove typo3/cms-core --no-update
@@ -58,7 +58,7 @@ php-cs-fixer:
 
 typoscript-lint:
   stage: typoscript
-  image: composer:1.6
+  image: composer:2
   script:
     - composer remove typo3/cms-core --no-update
     - composer install --no-progress --no-ansi --no-interaction
