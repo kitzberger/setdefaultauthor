@@ -1,4 +1,11 @@
 <?php
+
+/*
+ * This file is part of the package t3graf/extended_bootstrap-package.
+ * For the full copyright and license information, please read the
+ * LICENSE file that was distributed with this source code.
+ */
+
 namespace T3graf\Setdefaultauthor;
 
 /***************************************************************
@@ -22,6 +29,7 @@ namespace T3graf\Setdefaultauthor;
 use TYPO3\CMS\Backend\Configuration\TypoScript\ConditionMatching\ConditionMatcher;
 use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
 use TYPO3\CMS\Core\Cache\CacheManager;
+use TYPO3\CMS\Core\Information\Typo3Version;
 use TYPO3\CMS\Core\TypoScript\Parser\TypoScriptParser;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
@@ -51,10 +59,16 @@ TCAdefaults.sys_note.email = ' . $this->user['email'];
 TCAdefaults.pages.author = ' . $this->user['realName'] . '
 TCAdefaults.pages.author_email = ' . $this->user['email'];
         // Loop through all groups and add their 'TSconfig' fields
-        foreach ($this->includeGroupArray as $groupId) {
-            $collectedUserTSconfig['group_' . $groupId] = $this->userGroups[$groupId]['TSconfig'] ?? '';
+        $typo3Version = GeneralUtility::makeInstance(Typo3Version::class);
+        if ($typo3Version->getMajorVersion() === 10) {
+            foreach ($this->includeGroupArray as $groupId) {
+                $collectedUserTSconfig['group_' . $groupId] = $this->userGroups[$groupId]['TSconfig'] ?? '';
+            }
+        } else {
+            foreach ($this->userGroupsUID as $groupId) {
+                $collectedUserTSconfig['group_' . $groupId] = $this->userGroups[$groupId]['TSconfig'] ?? '';
+            }
         }
-
         $collectedUserTSconfig[] = $this->user['TSconfig'];
 
         // Check external files

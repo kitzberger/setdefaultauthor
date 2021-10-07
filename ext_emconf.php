@@ -1,14 +1,10 @@
 <?php
 
-/***************************************************************
- * Extension Manager/Repository config file for ext "setdefaultauthor".
- *
- * Auto generated 14-04-2016 16:46
- *
- * Manual updates:
- * Only the data in the array - everything else is removed by next
- * writing. "version" and "dependencies" must not be touched!
- ***************************************************************/
+/*
+ * This file is part of the package t3graf/extended_bootstrap-package.
+ * For the full copyright and license information, please read the
+ * LICENSE file that was distributed with this source code.
+ */
 
 $EM_CONF[$_EXTKEY] = [
   'title' => 'Set default author/email',
@@ -26,7 +22,7 @@ $EM_CONF[$_EXTKEY] = [
   [
     'depends' =>
     [
-      'typo3' => '10.4.0-10.4.99',
+      'typo3' => '10.4.0-11.5.99',
     ],
     'conflicts' =>
     [
