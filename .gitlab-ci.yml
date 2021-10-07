@@ -70,7 +70,7 @@ yaml-lint:
   before_script:
     - pip install yamllint==1.10.0
   script:
-    - yamllint -c .gitlab/yamllint.yaml Configuration/ Resources/
+    - yamllint -c .gitlab/yamllint.yaml Resources/
 
 TER-Upload:
   image: php:7.3-alpine
