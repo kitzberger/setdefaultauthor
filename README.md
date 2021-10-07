@@ -1,15 +1,16 @@
 # TYPO3 Extension `setdefaultauthor`
-[![pipeline status](https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/badges/master/pipeline.svg)](https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/-/commits/master)
-[![Latest Stable Version](https://poser.pugx.org/t3graf/setdefaultauthor/v/stable)](https://packagist.org/packages/t3graf/setdefaultauthor)
-[![Latest Unstable Version](https://poser.pugx.org/t3graf/setdefaultauthor/v/unstable)](https://packagist.org/packages/t3graf/setdefaultauthor)
-[![Total Downloads](https://poser.pugx.org/t3graf/setdefaultauthor/downloads)](https://packagist.org/packages/t3graf/setdefaultauthor)
-[![License](https://poser.pugx.org/t3graf/setdefaultauthor/license)](https://packagist.org/packages/t3graf/setdefaultauthor)
+[![TYPO3 compatibility](https://img.shields.io/static/v1?label=TYPO3&message=v10.4%20%7C%20v11.5&color=f49800&&logo=typo3&logoColor=f49800)](https://typo3.org)
+[![Latest Stable Version](https://img.shields.io/packagist/v/t3graf/setdefaultauthor?label=stable&color=33a2d8)](https://packagist.org/packages/t3graf/setdefaultauthor)
+[![Latest Unstable Version](https://img.shields.io/packagist/v/t3graf/setdefaultauthor?include_prereleases&label=unstable)](https://packagist.org/packages/t3graf/setdefaultauthor)
+[![Total Downloads](https://img.shields.io/packagist/dt/t3graf/setdefaultauthor?color=1081c1)](https://packagist.org/packages/t3graf/setdefaultauthor)
+[![License](https://img.shields.io/packagist/l/t3graf/setdefaultauthor?color=498e7f)](https://gitlab.com/t3graf-extensions/setdefaultauthor/-/blob/master/LICENSE.md)
+[![Gitlab pipeline status](https://img.shields.io/gitlab/pipeline/t3graf-extensions/setdefaultauthor/master?label=CI%2FCD&logo=gitlab)](https://gitlab.com/t3graf-extensions/setdefaultauthor/pipelines)
 
 > Defaults the author/email fields in pages to the info from the currently logged in user.
 
-- **Gitlab Repository**: [https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor](https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor)
+- **Gitlab Repository**: [https://gitlab.com/t3graf-extensions/setdefaultauthor](https://gitlab.com/t3graf-extensions/setdefaultauthor)
 - **TYPO3 Extension Repository**: [https://extensions.typo3.org/extension/setdefaultauthor](https://extensions.typo3.org/extension/setdefaultauthor)
-- **Found an issue?**: [https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/issues](https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/issues)
+- **Found an issue?**: [https://gitlab.com/t3graf-extensions/setdefaultauthor/issues](https://gitlab.com/t3graf-extensions/setdefaultauthor/issues)
 ## 1. Introduction
 ### Features
 
@@ -32,7 +33,7 @@ The recommended way to install the extension is by using [Composer][2]. In your 
 Download and install the extension `setdefaultauthor` with the extension manager module.
 
 ## 6. Contribution
-Please create an issue at [https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/issues](https://gitlab.com/typo3graf/developer-team/extensions/setdefaultauthor/issues).
+Please create an issue at [https://gitlab.com/t3graf-extensions/setdefaultauthor/issues](https://gitlab.com/t3graf-extensions/setdefaultauthor/issues).
 
 **Please use Gittlab only for bug-reporting or feature-requests. For support use the TYPO3 community channels or contact us by email.**
 
